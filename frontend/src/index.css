@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-ivory font-sans text-ink antialiased; }
+  h1, h2, h3, h4 { @apply font-display font-normal; }
+  ::selection { background: #4D5532; color: #F7F3EB; }
+  :focus-visible { outline: 2px solid #4D5532; outline-offset: 3px; }
+  section[id] { scroll-margin-top: 64px; }
+  input[type='range'] { accent-color: #4D5532; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
